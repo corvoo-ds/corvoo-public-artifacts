@@ -7,4 +7,4 @@
 | This repository's documentation and templates | MIT |
 | The Corvoo name and logo | Not licensed. Do not use them to identify other products. |
 
-Copyright (c) 2026 Vinicius Patrinhani.
+Copyright (c) 2026 VP Tech Solutions.
