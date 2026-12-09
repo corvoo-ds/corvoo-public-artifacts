@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in a Corvoo package or Corvoo Companion does not work as documented.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Corvoo packages and versions, or the Companion version.
+      placeholder: "@corvoo/react 0.15.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser or host, operating system and assistive technology if relevant. Leave out secrets and private files.

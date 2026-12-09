@@ -1,0 +1,20 @@
+# H-4: users without triage access cannot set labels, so Corvoo Companion appends a visible kind line to the
+# issue body. This workflow applies the matching label. The body is matched as data and never executed.
+name: Label Companion issues
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const labels = { bug: 'bug', feature: 'enhancement', 'component-proposal': 'component-proposal' };
+            const body = context.payload.issue.body ?? '';
+            const match = /^Submitted with Corvoo Companion · Kind: (bug|feature|component-proposal)\s*$/m.exec(body);
+            if (!match) return;
+            await github.rest.issues.addLabels({ ...context.repo, issue_number: context.payload.issue.number, labels: [labels[match[1]]] });

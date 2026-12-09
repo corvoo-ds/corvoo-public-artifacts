@@ -1,0 +1,22 @@
+name: Component proposal
+description: A new component or pattern for the Corvoo catalog.
+labels: [component-proposal]
+body:
+  - type: textarea
+    id: journey
+    attributes:
+      label: User journey
+      description: Who uses it, in which screen, and what they need to accomplish.
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing components considered
+      description: Which catalog components you tried and why they do not fit.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected behavior and states
