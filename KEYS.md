@@ -4,5 +4,5 @@ Design-system release manifests are signed with [minisign](https://jedisct1.gith
 
 | Key ID | Role | Public key |
 |---|---|---|
-| `corvoo-2026-a` | Primary | _pending_ |
-| `corvoo-2026-b` | Backup | _pending_ |
+| `corvoo-2026-a` | Primary, minisign key ID `7007921C6A13117F` | `RWR/ERNqHJIHcLWvznm3ZTsfskQXp2kiz4LWuZbnC7gO4C95m98aD0qN` |
+| `corvoo-2026-b` | Backup, minisign key ID `27D51DA91DAC0018` | `RWQYAKwdqR3VJ7nPPsI7dTfaojoX3kdp8HzC97H4r1oCiCaTjKNZ8eq0` |
