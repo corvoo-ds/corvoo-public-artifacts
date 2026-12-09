@@ -36,7 +36,7 @@ Corvoo Companion performs this check before it uses any release.
 
 ## Feedback
 
-Search the [issues](https://github.com/corvoo-ds/corvoo-public-artifacts/issues) first, then open a bug report, feature request or component proposal. Corvoo Companion can prepare and submit these for you after you review them. Write issues in English.
+Bug reports, feature requests and component proposals live in [corvoo-ds/corvoo-public-kanban](https://github.com/corvoo-ds/corvoo-public-kanban/issues). Search there first. Corvoo Companion can prepare and submit an issue for you after you review it. Write issues in English.
 
 ## Source
 
